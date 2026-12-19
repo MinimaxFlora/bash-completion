@@ -6,9 +6,9 @@ PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.xz
 PKG_SOURCE_URL:=https://github.com/scop/bash-completion/releases/download/$(PKG_VERSION)
-PKG_HASH:=88bcf85124f77f74f2f2f8bcd16ac4382d807a827ede742a64940c7116aea33f
+PKG_HASH:=2cd4103fedb5ab801d5dcee45fecc894a5452a76c9d4986039692b2f8899829f
 
-PKG_MAINTAINER:=MinimaxFlora <minimaxflora@gmail.com>
+PKG_MAINTAINER:=sbwml <admin@cooluc.com>
 PKG_LICENSE:=GPL-2.0
 PKG_LICENSE_FILES:=COPYING
 
